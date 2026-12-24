@@ -1,36 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 326 184" width="326" height="184" role="img" aria-label="FlickBox Services — Available Now: Custom software development for web, mobile, and cloud.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 326 192" width="326" height="192" role="img" aria-label="Services — Available Now: Custom software development for web, mobile, and cloud.">
   <defs>
-    <linearGradient id="dp1-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#060A13"/>
-      <stop offset="100%" stop-color="#0B1222"/>
+    <linearGradient id="ec1-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D1424"/>
+      <stop offset="100%" stop-color="#090F1C"/>
     </linearGradient>
-    <linearGradient id="dp1-top" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00FFA3" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#00FFA3" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0"/>
+    <linearGradient id="ec1-top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0066FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#0066FF" stop-opacity="0"/>
     </linearGradient>
   </defs>
   <style>
-    .display { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', Helvetica, Arial, sans-serif; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif; }
     .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, Menlo, monospace; }
   </style>
-  <rect x="1.5" y="1.5" width="323" height="181" rx="16" fill="url(#dp1-bg)" stroke="#154A42" stroke-width="1.25"/>
-  <rect x="52" y="1" width="222" height="2" rx="1" fill="url(#dp1-top)"/>
+  <rect x="0.8" y="0.8" width="324.4" height="190.4" rx="20" fill="url(#ec1-bg)" stroke="#1E293B" stroke-width="1.1"/>
+  <rect x="53" y="0.5" width="220" height="1.5" fill="url(#ec1-top)"/>
 
-  <rect x="18" y="18" width="26" height="26" rx="8" fill="#092136" stroke="#00F0FF" stroke-opacity="0.45"/>
-  <rect x="24.5" y="26.5" width="13" height="9" rx="1.6" fill="none" stroke="#00F0FF" stroke-width="1.35"/>
-  <path d="M 28.5 26.5 V 24.5 H 33.5 V 26.5" fill="none" stroke="#7DD3FC" stroke-width="1.25"/>
+  <rect x="20" y="20" width="38" height="38" rx="12" fill="#0B1C38" stroke="#0066FF" stroke-opacity="0.4"/>
+  <rect x="31" y="33.5" width="16" height="11" rx="2" fill="none" stroke="#38BDF8" stroke-width="1.5"/>
+  <path d="M 35.5 33.5 V 31 H 42.5 V 33.5" fill="none" stroke="#7DD3FC" stroke-width="1.35"/>
 
-  <rect x="196" y="20" width="112" height="22" rx="11" fill="#072220" stroke="#00FFA3" stroke-opacity="0.45"/>
-  <circle cx="210" cy="31" r="3" fill="#00FFA3"/>
-  <text x="220" y="34.5" class="mono" font-size="9" font-weight="700" fill="#6EE7B7">AVAILABLE NOW</text>
+  <rect x="196" y="28" width="110" height="22" rx="11" fill="#08241E" stroke="#10B981" stroke-opacity="0.4"/>
+  <circle cx="209" cy="39" r="2.8" fill="#10B981"/>
+  <text x="218" y="42.5" class="mono" font-size="9" font-weight="700" fill="#34D399">Available Now</text>
 
-  <text x="18" y="72" class="display" font-size="18" font-weight="800" fill="#F8FAFC">Services</text>
-  <text x="18" y="96" class="display" font-size="12" fill="#94A3B8">Our core offering: custom software</text>
-  <text x="18" y="113" class="display" font-size="12" fill="#94A3B8">development for web, mobile, and</text>
-  <text x="18" y="130" class="display" font-size="12" fill="#94A3B8">cloud. Built to scale.</text>
+  <text x="20" y="86" class="sans" font-size="18.5" font-weight="800" fill="#FFFFFF">Services</text>
+  <text x="20" y="109" class="sans" font-size="12" fill="#94A3B8">Our core offering: custom software</text>
+  <text x="20" y="126" class="sans" font-size="12" fill="#94A3B8">development for web, mobile, and</text>
+  <text x="20" y="143" class="sans" font-size="12" fill="#94A3B8">cloud. Built to scale.</text>
 
-  <line x1="18" y1="144" x2="308" y2="144" stroke="#162136" stroke-width="1"/>
-  <text x="18" y="166" class="mono" font-size="9.5" font-weight="700" fill="#00F0FF">EXPLORE SERVICES ↗</text>
-  <text x="308" y="166" text-anchor="end" class="mono" font-size="9" fill="#475569">/SERVICES</text>
+  <line x1="20" y1="156" x2="306" y2="156" stroke="#182235" stroke-width="1"/>
+  <text x="20" y="177" class="sans" font-size="12" font-weight="700" fill="#38BDF8">Explore Services  →</text>
 </svg>

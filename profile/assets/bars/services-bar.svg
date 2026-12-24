@@ -1,49 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 68" width="1000" height="68" role="img" aria-label="SYS.02 Core Offerings — End-to-End Engineering Services">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 54" width="1000" height="54" role="img" aria-label="02 Capabilities — End-to-End Engineering Services">
   <defs>
-    <linearGradient id="sb-bg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#050811"/>
-      <stop offset="50%" stop-color="#0A1122"/>
-      <stop offset="100%" stop-color="#050811"/>
+    <linearGradient id="sh-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="sb-rim" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.5"/>
-      <stop offset="50%" stop-color="#1E293B" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#C084FC" stop-opacity="0.5"/>
-    </linearGradient>
-    <linearGradient id="sb-beam" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#00F0FF" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#00FFA3" stop-opacity="0"/>
-    </linearGradient>
-    <clipPath id="sb-clip"><rect x="1.5" y="1.5" width="997" height="65" rx="16"/></clipPath>
   </defs>
   <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif; }
     .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, Menlo, monospace; }
-    .scan-sb { animation: sbGlide 5.2s linear infinite; }
-    .pulse-sb { animation: sbPulse 2.2s ease-in-out infinite; }
-    @keyframes sbGlide { 0% { transform: translateX(-220px); } 100% { transform: translateX(1040px); } }
-    @keyframes sbPulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
-    @media (prefers-reduced-motion: reduce) {
-      .scan-sb, .pulse-sb { animation: none !important; }
-    }
   </style>
-  <g clip-path="url(#sb-clip)">
-    <rect x="1.5" y="1.5" width="997" height="65" rx="16" fill="url(#sb-bg)"/>
-    <rect class="scan-sb" x="0" y="1" width="200" height="2" fill="url(#sb-beam)"/>
-  </g>
-  <rect x="1.5" y="1.5" width="997" height="65" rx="16" fill="none" stroke="url(#sb-rim)" stroke-width="1.2"/>
-
-  <g transform="translate(34, 34)">
-    <rect x="-13" y="-13" width="26" height="26" rx="8" fill="#0B192E" stroke="#00F0FF" stroke-opacity="0.5"/>
-    <polyline points="-5,-3.5 -8.5,0 -5,3.5" fill="none" stroke="#00F0FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-    <polyline points="5,-3.5 8.5,0 5,3.5" fill="none" stroke="#7DD3FC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-    <line x1="1.5" y1="-5" x2="-1.5" y2="5" stroke="#00FFA3" stroke-width="1.4" stroke-linecap="round"/>
-  </g>
-
-  <text x="62" y="31" class="mono" font-size="11.5" font-weight="700" fill="#F8FAFC" letter-spacing="1.8">SYS.02 <tspan fill="#334155">//</tspan> <tspan fill="#00F0FF">CORE OFFERINGS &amp; END-TO-END ENGINEERING</tspan></text>
-  <text x="62" y="48" class="mono" font-size="9.5" fill="#64748B" letter-spacing="0.8">WEB APPS · MOBILE APPS · CUSTOM BUSINESS SYSTEMS · MAINTENANCE &amp; GROWTH</text>
-
-  <rect x="836" y="21" width="140" height="26" rx="13" fill="#081C24" stroke="#00F0FF" stroke-opacity="0.4"/>
-  <circle class="pulse-sb" cx="852" cy="34" r="3" fill="#00FFA3"/>
-  <text x="863" y="37.5" class="mono" font-size="9.5" font-weight="700" fill="#7DD3FC">FLICKBOX.LK/SVC</text>
+  <text x="6" y="16" class="mono" font-size="10" font-weight="700" fill="#38BDF8" letter-spacing="2">02  /  CAPABILITIES</text>
+  <text x="6" y="42" class="sans" font-size="22" font-weight="800" fill="#FFFFFF" letter-spacing="-0.4">End-to-End Engineering</text>
+  <line x1="274" y1="35" x2="862" y2="35" stroke="url(#sh-line)" stroke-width="1"/>
+  <text x="994" y="38" text-anchor="end" class="mono" font-size="10" font-weight="600" fill="#64748B">FLICKBOX.LK/SERVICES  →</text>
 </svg>

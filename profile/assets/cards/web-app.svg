@@ -1,50 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 176" width="490" height="176" role="img" aria-label="Web Application Development — Fast, reliable web apps, SaaS platforms, web portals, and admin panels.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 190" width="490" height="190" role="img" aria-label="01 Web Application Development — SaaS platforms, web portals, and admin panels.">
   <defs>
-    <linearGradient id="sv1-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#060A13"/>
-      <stop offset="100%" stop-color="#0B1222"/>
+    <linearGradient id="s1-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D1424"/>
+      <stop offset="100%" stop-color="#090F1C"/>
     </linearGradient>
-    <linearGradient id="sv1-top" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#C084FC" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#C084FC" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#C084FC" stop-opacity="0"/>
+    <linearGradient id="s1-top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
     </linearGradient>
   </defs>
   <style>
-    .display { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', Helvetica, Arial, sans-serif; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif; }
     .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, Menlo, monospace; }
-    .pulse { animation: rPulse 2.6s ease-in-out infinite; }
-    @keyframes rPulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
-    @media (prefers-reduced-motion: reduce) { .pulse { animation: none !important; } }
   </style>
+  <rect x="0.8" y="0.8" width="488.4" height="188.4" rx="20" fill="url(#s1-bg)" stroke="#1E293B" stroke-width="1.1"/>
+  <rect x="85" y="0.5" width="320" height="1.5" fill="url(#s1-top)"/>
 
-  <rect x="1.5" y="1.5" width="487" height="173" rx="16" fill="url(#sv1-bg)" stroke="#3B2464" stroke-width="1.25"/>
-  <rect x="75" y="1" width="340" height="2" rx="1" fill="url(#sv1-top)"/>
+  <!-- Icon Tile -->
+  <rect x="24" y="22" width="40" height="40" rx="12" fill="#171436" stroke="#818CF8" stroke-opacity="0.35"/>
+  <polyline points="39,37 34,42 39,47" fill="none" stroke="#A78BFA" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="49,37 54,42 49,47" fill="none" stroke="#C4B5FD" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="45.5" y1="35.5" x2="42.5" y2="48.5" stroke="#818CF8" stroke-width="1.5" stroke-linecap="round"/>
 
-  <rect x="20" y="19" width="24" height="24" rx="7" fill="#1A1034" stroke="#C084FC" stroke-opacity="0.45"/>
-  <polyline points="28,27 25,31 28,35" fill="none" stroke="#C084FC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <polyline points="36,27 39,31 36,35" fill="none" stroke="#E9D5FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <line x1="33" y1="26" x2="31" y2="36" stroke="#00F0FF" stroke-width="1.3" stroke-linecap="round"/>
+  <text x="466" y="42" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#334155" letter-spacing="1.4">01 · WEB.APP</text>
 
-  <text x="54" y="35.5" class="display" font-size="15.5" font-weight="700" fill="#F8FAFC">Web Application Development</text>
+  <text x="24" y="90" class="sans" font-size="18.5" font-weight="800" fill="#FFFFFF" letter-spacing="-0.2">Web Application Development</text>
+  <text x="24" y="114" class="sans" font-size="12.5" fill="#94A3B8">Fast, reliable web applications — from simple portals to full-scale</text>
+  <text x="24" y="132" class="sans" font-size="12.5" fill="#94A3B8">SaaS platforms tailored precisely to your business needs.</text>
 
-  <rect x="394" y="20" width="76" height="22" rx="6" fill="#0A1324" stroke="#3B2464"/>
-  <text x="432" y="34.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#E9D5FF">WEB.APP</text>
+  <line x1="24" y1="148" x2="466" y2="148" stroke="#182235" stroke-width="1"/>
 
-  <text x="20" y="64" class="mono" font-size="9.5" font-weight="600" fill="#475569" letter-spacing="1.1">01 // WEB.APP  ·  <tspan fill="#64748B">SAAS · PORTALS · ADMIN PANELS</tspan></text>
+  <rect x="24" y="157" width="96" height="22" rx="6" fill="#0F172A" stroke="#1E293B"/>
+  <text x="72" y="171.5" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">SaaS Platforms</text>
 
-  <text x="20" y="91" class="display" font-size="13" fill="#94A3B8">Fast, reliable web applications — from tailored business</text>
-  <text x="20" y="110" class="display" font-size="13" fill="#94A3B8">portals to full-scale SaaS platforms built for speed.</text>
+  <rect x="127" y="157" width="84" height="22" rx="6" fill="#0F172A" stroke="#1E293B"/>
+  <text x="169" y="171.5" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Web Portals</text>
 
-  <line x1="20" y1="126" x2="470" y2="126" stroke="#162136" stroke-width="1"/>
+  <rect x="218" y="157" width="88" height="22" rx="6" fill="#0F172A" stroke="#1E293B"/>
+  <text x="262" y="171.5" text-anchor="middle" class="mono" font-size="9.5" fill="#94A3B8">Admin Panels</text>
 
-  <rect x="20" y="138" width="122" height="22" rx="6" fill="#1A1034" stroke="#C084FC" stroke-opacity="0.4"/>
-  <circle class="pulse" cx="32" cy="149" r="3" fill="#C084FC"/>
-  <text x="41" y="152.5" class="mono" font-size="9.2" font-weight="700" fill="#E9D5FF">SAAS PLATFORMS</text>
-
-  <rect x="149" y="138" width="90" height="22" rx="6" fill="#0D1426" stroke="#1E293B"/>
-  <text x="194" y="152.5" text-anchor="middle" class="mono" font-size="9.2" font-weight="600" fill="#94A3B8">WEB PORTALS</text>
-
-  <rect x="380" y="138" width="90" height="22" rx="6" fill="#0A1324" stroke="#C084FC" stroke-opacity="0.5"/>
-  <text x="425" y="152.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#C084FC">DISCUSS ↗</text>
+  <text x="466" y="172" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#A78BFA">DISCUSS  →</text>
 </svg>

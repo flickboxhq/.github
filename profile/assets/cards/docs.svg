@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 326 192" width="326" height="192" role="img" aria-label="FlickBox Docs — Coming Soon: Official documentation, API references, and comprehensive guides.">
+  <defs>
+    <linearGradient id="ec5-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D1424"/>
+      <stop offset="100%" stop-color="#090F1C"/>
+    </linearGradient>
+    <linearGradient id="ec5-top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FB7185" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#F43F5E" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, Menlo, monospace; }
+    .pulse { animation: dPulse 2.2s ease-in-out infinite; }
+    @keyframes dPulse { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .pulse { animation: none !important; } }
+  </style>
+  <rect x="0.8" y="0.8" width="324.4" height="190.4" rx="20" fill="url(#ec5-bg)" stroke="#1E293B" stroke-width="1.1"/>
+  <rect x="53" y="0.5" width="220" height="1.5" fill="url(#ec5-top)"/>
+
+  <!-- Open Book Icon Tile -->
+  <rect x="20" y="20" width="38" height="38" rx="12" fill="#2A0F1D" stroke="#F43F5E" stroke-opacity="0.4"/>
+  <path d="M 39 33 C 36.5 31.2 33 31.2 30.5 32.5 V 45.5 C 33 44.2 36.5 44.2 39 46 C 41.5 44.2 45 44.2 47.5 45.5 V 32.5 C 45 31.2 41.5 31.2 39 33 Z" fill="none" stroke="#FB7185" stroke-width="1.45" stroke-linejoin="round"/>
+  <line x1="39" y1="33" x2="39" y2="46" stroke="#FB7185" stroke-width="1.35"/>
+
+  <rect x="206" y="28" width="100" height="22" rx="11" fill="#2A0F1D" stroke="#F43F5E" stroke-opacity="0.4"/>
+  <circle class="pulse" cx="219" cy="39" r="2.8" fill="#F43F5E"/>
+  <text x="228" y="42.5" class="mono" font-size="9" font-weight="700" fill="#FDA4AF">Coming Soon</text>
+
+  <text x="20" y="86" class="sans" font-size="18.5" font-weight="800" fill="#FFFFFF">Docs</text>
+  <text x="20" y="109" class="sans" font-size="12" fill="#94A3B8">Official documentation, API</text>
+  <text x="20" y="126" class="sans" font-size="12" fill="#94A3B8">references, and comprehensive</text>
+  <text x="20" y="143" class="sans" font-size="12" fill="#94A3B8">guides for our platforms &amp; tools.</text>
+
+  <line x1="20" y1="156" x2="306" y2="156" stroke="#182235" stroke-width="1"/>
+  <text x="20" y="177" class="sans" font-size="12" font-weight="700" fill="#FB7185">Explore Docs  →</text>
+</svg>

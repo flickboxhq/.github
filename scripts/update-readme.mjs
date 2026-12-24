@@ -14,8 +14,6 @@ const ghHeaders = {
   ...(TOKEN ? { Authorization: `Bearer ${TOKEN}` } : {}),
 };
 
-// ---------- helpers ----------
-
 function decodeEntities(text) {
   return (text || "")
     .replace(/&amp;/g, "&")
@@ -81,7 +79,6 @@ function replaceSection(readme, name, content, { required = false } = {}) {
 
   if (startIdx === -1 || endIdx === -1 || endIdx < startIdx) {
     if (required) throw new Error(`Markers for ${name} not found in ${README}`);
-    console.log(`Skipping ${name}: markers not found.`);
     return readme;
   }
 
@@ -93,8 +90,6 @@ function replaceSection(readme, name, content, { required = false } = {}) {
     readme.slice(endIdx)
   );
 }
-
-// ---------- GitHub Org API fetching ----------
 
 async function fetchOrgRepos() {
   const url =
@@ -108,174 +103,120 @@ async function fetchOrgRepos() {
   return await res.json();
 }
 
-// ---------- Spatial OS Themes ----------
-
-const CARD_THEMES = [
-  { accent: "#00F0FF", soft: "#7DD3FC", pillBg: "#092136", border: "#1B3B5E" },
-  { accent: "#C084FC", soft: "#E9D5FF", pillBg: "#1A1034", border: "#3B2464" },
-  { accent: "#00FFA3", soft: "#6EE7B7", pillBg: "#082422", border: "#154A42" },
-  { accent: "#60A5FA", soft: "#BFDBFE", pillBg: "#101E3A", border: "#243B6B" },
-];
-
-const LANG_THEMES = {
-  TypeScript: { accent: "#60A5FA", soft: "#BFDBFE", pillBg: "#101E3A", border: "#243B6B" },
-  JavaScript: { accent: "#FACC15", soft: "#FEF08A", pillBg: "#211D0C", border: "#4A3E14" },
-  Dart: { accent: "#00F0FF", soft: "#7DD3FC", pillBg: "#092136", border: "#1B3B5E" },
-  Flutter: { accent: "#00F0FF", soft: "#7DD3FC", pillBg: "#092136", border: "#1B3B5E" },
-  Go: { accent: "#22D3EE", soft: "#A5F3FC", pillBg: "#08242C", border: "#154A58" },
-  Python: { accent: "#00FFA3", soft: "#6EE7B7", pillBg: "#082422", border: "#154A42" },
-  PHP: { accent: "#C084FC", soft: "#E9D5FF", pillBg: "#1A1034", border: "#3B2464" },
-  Kotlin: { accent: "#A855F7", soft: "#E9D5FF", pillBg: "#1A1034", border: "#3B2464" },
-  Vue: { accent: "#34D399", soft: "#A7F3D0", pillBg: "#082422", border: "#154A42" },
-  Java: { accent: "#FB923C", soft: "#FED7AA", pillBg: "#24160B", border: "#4E2E16" },
-  HTML: { accent: "#FB923C", soft: "#FED7AA", pillBg: "#24160B", border: "#4E2E16" },
-  CSS: { accent: "#818CF8", soft: "#C7D2FE", pillBg: "#141838", border: "#2D346B" },
+const LANG_COLORS = {
+  TypeScript: "#38BDF8",
+  JavaScript: "#FACC15",
+  Dart: "#22D3EE",
+  Flutter: "#22D3EE",
+  Go: "#38BDF8",
+  Python: "#34D399",
+  PHP: "#A78BFA",
+  Kotlin: "#818CF8",
+  Vue: "#2DD4BF",
+  Java: "#FB923C",
+  HTML: "#FB923C",
+  CSS: "#818CF8",
 };
 
-function getRepoTheme(lang, index) {
-  if (lang && LANG_THEMES[lang]) return LANG_THEMES[lang];
-  return CARD_THEMES[index % CARD_THEMES.length];
-}
-
-// ---------- Repository Card Generator (490 x 176) ----------
-
 function buildRepoCardSvg(repo, index) {
-  const theme = getRepoTheme(repo.language, index);
-  const idPrefix = `rc${index + 1}`;
+  const accent = LANG_COLORS[repo.language] || "#38BDF8";
+  const idPrefix = `fbrc${index + 1}`;
   const repoName = repo.name.length > 30 ? repo.name.slice(0, 29) + "…" : repo.name;
   const rawDesc =
     decodeEntities(repo.description || "").replace(/\s+/g, " ").trim() ||
-    "Public engineering repository from FlickBox Technologies.";
+    "Open-source project by FlickBox Technologies.";
   const descLines = wrapText(rawDesc, 66, 2);
   const langLabel = repo.language || "Multi-stack";
-  const langWidth = Math.max(66, Math.round(langLabel.length * 6.5 + 26));
-  const updatedLabel = formatDate(repo.pushed_at).toUpperCase() || "ACTIVE";
+  const langWidth = Math.max(66, Math.round(langLabel.length * 6.5 + 24));
+  const updatedLabel = formatDate(repo.pushed_at) || "Active";
   const stars = Number(repo.stargazers_count || 0);
   const forks = Number(repo.forks_count || 0);
 
   const descMarkup =
     descLines.length === 1
-      ? `<text x="20" y="96" class="display" font-size="13" fill="#94A3B8">${escapeXml(descLines[0])}</text>`
-      : `<text x="20" y="91" class="display" font-size="13" fill="#94A3B8">${escapeXml(descLines[0])}</text>` +
-        `<text x="20" y="110" class="display" font-size="13" fill="#94A3B8">${escapeXml(descLines[1])}</text>`;
-
-  const statsX = forks > 0 ? 356 : 412;
-  const forkMarkup =
-    forks > 0
-      ? `<rect x="414" y="20" width="56" height="22" rx="6" fill="#0A1324" stroke="#1E293B"/>
-         <text x="442" y="34.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#94A3B8">⑂ ${forks}</text>`
-      : "";
+      ? `<text x="24" y="96" class="sans" font-size="12.5" fill="#94A3B8">${escapeXml(descLines[0])}</text>`
+      : `<text x="24" y="90" class="sans" font-size="12.5" fill="#94A3B8">${escapeXml(descLines[0])}</text>` +
+        `<text x="24" y="109" class="sans" font-size="12.5" fill="#94A3B8">${escapeXml(descLines[1])}</text>`;
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 176" width="490" height="176" role="img" aria-label="${escapeXml(repo.name)}: ${escapeXml(rawDesc)}">
   <defs>
-    <linearGradient id="${idPrefix}-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#060A13"/>
-      <stop offset="100%" stop-color="#0B1222"/>
+    <linearGradient id="${idPrefix}-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D1424"/>
+      <stop offset="100%" stop-color="#090F1C"/>
     </linearGradient>
     <linearGradient id="${idPrefix}-top" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="${theme.accent}" stop-opacity="0"/>
-      <stop offset="50%" stop-color="${theme.accent}" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="${theme.accent}" stop-opacity="0"/>
+      <stop offset="0%" stop-color="${accent}" stop-opacity="0"/>
+      <stop offset="50%" stop-color="${accent}" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="${accent}" stop-opacity="0"/>
     </linearGradient>
   </defs>
   <style>
-    .display { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', Helvetica, Arial, sans-serif; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif; }
     .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, Menlo, monospace; }
-    .pulse { animation: rPulse 2.6s ease-in-out infinite; }
-    @keyframes rPulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
-    @media (prefers-reduced-motion: reduce) { .pulse { animation: none !important; } }
   </style>
 
-  <rect x="1.5" y="1.5" width="487" height="173" rx="16" fill="url(#${idPrefix}-bg)" stroke="${theme.border}" stroke-width="1.25"/>
-  <rect x="75" y="1" width="340" height="2" rx="1" fill="url(#${idPrefix}-top)"/>
+  <rect x="0.8" y="0.8" width="488.4" height="174.4" rx="20" fill="url(#${idPrefix}-bg)" stroke="#1E293B" stroke-width="1.1"/>
+  <rect x="85" y="0.5" width="320" height="1.5" fill="url(#${idPrefix}-top)"/>
 
-  <rect x="20" y="19" width="24" height="24" rx="7" fill="${theme.pillBg}" stroke="${theme.accent}" stroke-opacity="0.45"/>
-  <circle cx="29" cy="27" r="2" fill="none" stroke="${theme.accent}" stroke-width="1.4"/>
-  <circle cx="29" cy="35" r="2" fill="none" stroke="${theme.accent}" stroke-width="1.4"/>
-  <circle cx="36" cy="30" r="2" fill="none" stroke="${theme.soft}" stroke-width="1.4"/>
-  <line x1="29" y1="29" x2="29" y2="33" stroke="${theme.accent}" stroke-width="1.3"/>
-  <path d="M 29 33.5 Q 36 33.5 36 32" fill="none" stroke="${theme.soft}" stroke-width="1.3"/>
+  <rect x="24" y="20" width="32" height="32" rx="10" fill="#0F192E" stroke="${accent}" stroke-opacity="0.35"/>
+  <circle cx="36" cy="32" r="2.2" fill="none" stroke="${accent}" stroke-width="1.4"/>
+  <circle cx="36" cy="40" r="2.2" fill="none" stroke="${accent}" stroke-width="1.4"/>
+  <circle cx="44" cy="35" r="2.2" fill="none" stroke="#94A3B8" stroke-width="1.4"/>
+  <line x1="36" y1="34.2" x2="36" y2="37.8" stroke="${accent}" stroke-width="1.3"/>
+  <path d="M 36 38.5 Q 44 38.5 44 37.2" fill="none" stroke="#94A3B8" stroke-width="1.3"/>
 
-  <text x="54" y="35.5" class="display" font-size="15.5" font-weight="700" fill="#F8FAFC">${escapeXml(repoName)}</text>
+  <text x="68" y="34" class="sans" font-size="16" font-weight="800" fill="#FFFFFF">${escapeXml(repoName)}</text>
+  <text x="68" y="50" class="mono" font-size="9.5" fill="#64748B">flickboxhq/${escapeXml(repoName)}</text>
 
-  <rect x="${statsX}" y="20" width="58" height="22" rx="6" fill="#0A1324" stroke="${theme.border}"/>
-  <text x="${statsX + 29}" y="34.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="${stars > 0 ? "#FDE68A" : "#94A3B8"}">★ ${stars}</text>
-  ${forkMarkup}
-
-  <text x="20" y="64" class="mono" font-size="9.5" font-weight="600" fill="#475569" letter-spacing="1.1">LABS // 0${index + 1}  ·  <tspan fill="#64748B">PUBLIC MODULE</tspan></text>
+  <text x="466" y="38" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="${stars > 0 ? "#FBBF24" : "#64748B"}">★ ${stars}${forks > 0 ? `  ·  ⑂ ${forks}` : ""}</text>
 
   ${descMarkup}
 
-  <line x1="20" y1="126" x2="470" y2="126" stroke="#162136" stroke-width="1"/>
+  <line x1="24" y1="128" x2="466" y2="128" stroke="#182235" stroke-width="1"/>
 
-  <rect x="20" y="138" width="${langWidth}" height="22" rx="6" fill="${theme.pillBg}" stroke="${theme.accent}" stroke-opacity="0.4"/>
-  <circle class="pulse" cx="32" cy="149" r="3" fill="${theme.accent}"/>
-  <text x="41" y="152.5" class="mono" font-size="9.5" font-weight="700" fill="${theme.soft}">${escapeXml(langLabel)}</text>
+  <rect x="24" y="138" width="${langWidth}" height="22" rx="6" fill="#0F172A" stroke="#1E293B"/>
+  <circle cx="35" cy="149" r="3" fill="${accent}"/>
+  <text x="44" y="152.5" class="mono" font-size="9.5" font-weight="600" fill="#CBD5E1">${escapeXml(langLabel)}</text>
 
-  <text x="${28 + langWidth + 10}" y="152.5" class="mono" font-size="9.5" fill="#64748B">SYNC · ${escapeXml(updatedLabel)}</text>
+  <text x="${36 + langWidth}" y="152.5" class="mono" font-size="9.5" fill="#64748B">Updated ${escapeXml(updatedLabel)}</text>
 
-  <rect x="386" y="138" width="84" height="22" rx="6" fill="#0A1324" stroke="${theme.accent}" stroke-opacity="0.5"/>
-  <text x="428" y="152.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="${theme.accent}">SOURCE ↗</text>
+  <text x="466" y="152.5" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#38BDF8">VIEW REPO  →</text>
 </svg>
 `;
 }
 
 function buildLabsStatusSvg() {
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 144" width="1000" height="144" role="img" aria-label="FlickBox Labs Open-Source Registry — Auto-synced public repositories for github.com/flickboxhq">
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 132" width="1000" height="132" role="img" aria-label="FlickBox Labs Open Source — Upcoming public repositories at github.com/flickboxhq">
   <defs>
-    <linearGradient id="ls-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#05070E"/>
-      <stop offset="100%" stop-color="#0A1021"/>
-    </linearGradient>
-    <linearGradient id="ls-rim" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#C084FC" stop-opacity="0.45"/>
-      <stop offset="50%" stop-color="#1E293B" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#00FFA3" stop-opacity="0.45"/>
+    <linearGradient id="ls-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D1424"/>
+      <stop offset="100%" stop-color="#090F1C"/>
     </linearGradient>
     <linearGradient id="ls-top" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#C084FC" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#00F0FF" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#00FFA3" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#0066FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
     </linearGradient>
-    <filter id="ls-glow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="2.5" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
   </defs>
   <style>
-    .display { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', Helvetica, Arial, sans-serif; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif; }
     .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, Menlo, monospace; }
-    .spin { animation: lSpin 14s linear infinite; }
-    .pulse { animation: lPulse 2.4s ease-in-out infinite; }
-    @keyframes lSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-    @keyframes lPulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
-    @media (prefers-reduced-motion: reduce) { .spin, .pulse { animation: none !important; } }
   </style>
 
-  <rect x="1.5" y="1.5" width="997" height="141" rx="18" fill="url(#ls-bg)" stroke="url(#ls-rim)" stroke-width="1.25"/>
-  <rect x="160" y="1" width="680" height="2" rx="1" fill="url(#ls-top)"/>
+  <rect x="0.8" y="0.8" width="998.4" height="130.4" rx="20" fill="url(#ls-bg)" stroke="#1E293B" stroke-width="1.1"/>
+  <rect x="180" y="0.5" width="640" height="1.5" fill="url(#ls-top)"/>
 
-  <!-- Animated Orbital Registry Core -->
-  <g transform="translate(68, 72)">
-    <circle cx="0" cy="0" r="30" fill="#0B1328" stroke="#1E3050" stroke-width="1.2"/>
-    <g class="spin">
-      <circle cx="0" cy="0" r="22" fill="none" stroke="#C084FC" stroke-width="2" stroke-dasharray="40 36 18 36" stroke-linecap="round"/>
-    </g>
-    <circle class="pulse" cx="0" cy="0" r="5" fill="#00FFA3" filter="url(#ls-glow)"/>
-  </g>
+  <!-- Clean Rounded-Square Flask Icon -->
+  <rect x="28" y="40" width="52" height="52" rx="15" fill="#0B1C38" stroke="#0066FF" stroke-opacity="0.4"/>
+  <path d="M 50.5 55 H 57.5 M 51.5 55 V 62 L 45.2 73.2 C 44.7 74.2 45.4 75.5 46.6 75.5 H 61.4 C 62.6 75.5 63.3 74.2 62.8 73.2 L 56.5 62 V 55" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="53" cy="70.5" r="1.6" fill="#22D3EE"/>
 
-  <text x="122" y="44" class="mono" font-size="10" font-weight="700" fill="#C084FC" letter-spacing="1.6">FLICKBOX LABS // OPEN-SOURCE REGISTRY</text>
-  <text x="122" y="74" class="display" font-size="20" font-weight="800" fill="#F8FAFC">Engineering open-source tools &amp; experimental builds.</text>
-  <text x="122" y="99" class="display" font-size="13" fill="#94A3B8">New public repositories under github.com/flickboxhq sync automatically into this showcase grid.</text>
+  <text x="102" y="46" class="mono" font-size="9.5" font-weight="700" fill="#38BDF8" letter-spacing="1.6">OPEN-SOURCE REGISTRY  ·  AUTO-SYNCED</text>
+  <text x="102" y="74" class="sans" font-size="19" font-weight="800" fill="#FFFFFF">Open-source tools &amp; experimental builds from FlickBox Labs.</text>
+  <text x="102" y="98" class="sans" font-size="12.5" fill="#94A3B8">Public repositories published under github.com/flickboxhq automatically appear here via GitHub Actions.</text>
 
-  <g transform="translate(122, 112)" class="mono" font-size="9.5" font-weight="600">
-    <text x="0" y="11" fill="#00F0FF">● GITHUB.COM/FLICKBOXHQ</text>
-    <text x="184" y="11" fill="#C084FC">● OPEN-SOURCE TOOLS</text>
-    <text x="346" y="11" fill="#00FFA3">● AUTO-SYNC WORKFLOW READY</text>
-  </g>
-
-  <rect x="822" y="54" width="148" height="36" rx="10" fill="#081C24" stroke="#00FFA3" stroke-opacity="0.5"/>
-  <text x="896" y="76" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#00FFA3">VIEW ORG ↗</text>
+  <rect x="824" y="48" width="146" height="36" rx="18" fill="#0B1C38" stroke="#38BDF8" stroke-opacity="0.4"/>
+  <text x="897" y="70" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#38BDF8">View Org  →</text>
 </svg>
 `;
 }
@@ -297,7 +238,7 @@ async function generateRepoCards(repos) {
 
 function buildRepoCardGrid(cards) {
   if (cards.length === 0) {
-    return `<div align="center">\n  <a href="https://github.com/orgs/${ORG}/repositories"><img src="./assets/generated/labs-status.svg" width="100%" alt="FlickBox Labs Open-Source Registry — View github.com/${ORG}" /></a>\n</div>`;
+    return `<div align="center">\n  <a href="https://github.com/orgs/${ORG}/repositories"><img src="./assets/generated/labs-status.svg" width="100%" alt="FlickBox Labs Open Source — View github.com/${ORG}" /></a>\n</div>`;
   }
 
   const rows = [];
@@ -314,8 +255,6 @@ function buildRepoCardGrid(cards) {
 
   return `<div align="center">\n${rows.join("\n  <br/>\n")}\n</div>`;
 }
-
-// ---------- main ----------
 
 async function main() {
   await mkdir(GENERATED_DIR, { recursive: true });

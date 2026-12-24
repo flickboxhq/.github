@@ -1,42 +1,36 @@
 <div align="center">
 
-<img src="./assets/sections/header.svg" width="100%" alt="FLICKBOX.OS — FlickBox Technologies: Building Digital Excellence. Driven by Innovation. Built for Growth.">
+<a href="https://www.flickbox.lk"><img src="./assets/sections/header.svg" width="100%" alt="FlickBox Technologies — Building Digital Excellence. Driven by Innovation. Built for Growth."></a>
 
 <br/>
 
-<img src="./assets/sections/about.svg" width="100%" alt="SYS.01 Who We Are, Leadership (Pubudu Ishan Wickrama Arachchi), Vision, Mission, and Engineering Standards (UI/UX First, Secure by Default, Performance Matters)">
+<img src="./assets/sections/about.svg" width="100%" alt="Who We Are — FlickBox Technologies Story, Founder Pubudu Ishan Wickrama Arachchi, Vision, Mission, and Engineering Standards">
 
-<br/>
+<br/><br/>
 
-<img src="./assets/bars/services-bar.svg" width="100%" alt="SYS.02 Core Offerings and End-to-End Engineering">
+<a href="https://www.flickbox.lk/services"><img src="./assets/bars/services-bar.svg" width="100%" alt="02 Capabilities — End-to-End Engineering"></a>
 
 </div>
 
 <div align="center">
   <a href="https://www.flickbox.lk/services"><img src="./assets/cards/web-app.svg" width="49%" alt="Web Application Development — SaaS Platforms, Web Portals &amp; Admin Panels" /></a>
-  <a href="https://www.flickbox.lk/services"><img src="./assets/cards/mobile-app.svg" width="49%" alt="Mobile App Development — iOS &amp; Android Apps with Scalable API Backends" /></a>
+  <a href="https://www.flickbox.lk/services"><img src="./assets/cards/mobile-app.svg" width="49%" alt="Mobile App Development — iOS &amp; Android Apps with API Backends" /></a>
   <br/>
   <a href="https://www.flickbox.lk/services"><img src="./assets/cards/business-systems.svg" width="49%" alt="Custom Business Systems — Custom CRMs, ERPs &amp; Workflow Automation" /></a>
-  <a href="https://www.flickbox.lk/services"><img src="./assets/cards/maintenance-growth.svg" width="49%" alt="Maintenance &amp; Growth Support — Cloud, CI/CD, Security &amp; Feature Growth" /></a>
+  <a href="https://www.flickbox.lk/services"><img src="./assets/cards/maintenance-growth.svg" width="49%" alt="Maintenance &amp; Growth Support — Server Ops, Security &amp; Feature Growth" /></a>
 </div>
 
 <div align="center">
 
 <br/>
 
-<img src="./assets/sections/stack.svg" width="100%" alt="SYS.03 3D Isometric System Architecture and Engineering Tech Matrix: React, Next.js, Flutter, Node.js, NestJS, TypeScript, Kotlin, Vue.js, Laravel, Python, JavaScript, PostgreSQL, MySQL, MSSQL, Firebase, GCP, Azure, Git">
+<img src="./assets/bars/process-bar.svg" width="100%" alt="03 Methodology and Culture — How We Work and Core Values">
 
-<br/>
+<img src="./assets/sections/process.svg" width="100%" alt="How We Work (Discovery, Design, Development, Deploy), Our Core Values (Creativity, Research, Innovation, Transparency, Quality, Agility), and Why Work With Us">
 
-<img src="./assets/bars/process-bar.svg" width="100%" alt="SYS.04 Execution Pipeline, Core Values and Why Work With Us">
+<br/><br/>
 
-<br/>
-
-<img src="./assets/sections/process.svg" width="100%" alt="How We Work (Discovery, Design, Development, Deploy), Six Core Values (Creativity, Research, Innovation, Transparency, Quality, Agility), Why Work With Us (Direct Collaboration, Business-First Approach, Scalable Ownership), and Guarantees">
-
-<br/>
-
-<img src="./assets/bars/ecosystem-bar.svg" width="100%" alt="SYS.05 Explore FlickBox Ecosystem">
+<img src="./assets/bars/ecosystem-bar.svg" width="100%" alt="04 Ecosystem — Explore FlickBox">
 
 </div>
 
@@ -44,37 +38,41 @@
   <a href="https://www.flickbox.lk/services"><img src="./assets/cards/services.svg" width="32.5%" alt="Services — Available Now: Custom software development for web, mobile, and cloud." /></a>
   <a href="https://www.flickbox.lk/products"><img src="./assets/cards/products.svg" width="32.5%" alt="Products — Coming Soon: Premium digital products crafted for global businesses." /></a>
   <a href="https://www.flickbox.lk/labs"><img src="./assets/cards/labs.svg" width="32.5%" alt="Labs — Coming Soon: Experimental playground for research and open-source tools." /></a>
+  <br/>
+  <a href="https://www.flickbox.lk/blog"><img src="./assets/cards/blog.svg" width="32.5%" alt="Blog — Coming Soon: Engineering deep-dives, design thinking, and behind-the-scenes stories." /></a>
+  <a href="https://www.flickbox.lk/docs"><img src="./assets/cards/docs.svg" width="32.5%" alt="Docs — Coming Soon: Official documentation, API references, and guides." /></a>
+  <a href="https://www.flickbox.lk/careers"><img src="./assets/cards/careers.svg" width="32.5%" alt="Careers — Coming Soon: Join our mission in building next-gen digital experiences." /></a>
 </div>
 
 <div align="center">
 
 <br/>
 
-<img src="./assets/bars/repos-bar.svg" width="100%" alt="SYS.06 FlickBox Labs and Open-Source Repositories">
+<img src="./assets/bars/repos-bar.svg" width="100%" alt="05 Open Source — FlickBox Labs Repositories">
 
 </div>
 
 <!--ORG_REPOS:START-->
 <div align="center">
-  <a href="https://github.com/orgs/flickboxhq/repositories"><img src="./assets/generated/labs-status.svg" width="100%" alt="FlickBox Labs Open-Source Registry — View github.com/flickboxhq" /></a>
+  <a href="https://github.com/orgs/flickboxhq/repositories"><img src="./assets/generated/labs-status.svg" width="100%" alt="FlickBox Labs Open Source — View github.com/flickboxhq" /></a>
 </div>
 <!--ORG_REPOS:END-->
 
 <div align="center">
 
+<br/><br/>
+
+<a href="https://www.flickbox.lk/contact"><img src="./assets/footer/banner.svg" width="100%" alt="Start a Project — Ready to build something amazing? Book a free consultation, response within 24 hours."></a>
+
 <br/>
 
-<img src="./assets/footer/banner.svg" width="100%" alt="FLICKBOX.OS Direct Line — Ready to build something amazing? Book a free consultation, response within 24 hours.">
-
-<br/>
-
-<a href="https://www.facebook.com/flickboxhq"><img src="./assets/footer/icons/facebook.svg" width="48" height="48" alt="Facebook" /></a>&nbsp;&nbsp;
-<a href="https://www.linkedin.com/company/flickboxhq"><img src="./assets/footer/icons/linkedin.svg" width="48" height="48" alt="LinkedIn" /></a>&nbsp;&nbsp;
-<a href="https://www.instagram.com/flickboxhq"><img src="./assets/footer/icons/instagram.svg" width="48" height="48" alt="Instagram" /></a>&nbsp;&nbsp;
-<a href="https://www.threads.com/@flickboxhq"><img src="./assets/footer/icons/threads.svg" width="48" height="48" alt="Threads" /></a>&nbsp;&nbsp;
-<a href="https://www.youtube.com/@flickboxlk"><img src="./assets/footer/icons/youtube.svg" width="48" height="48" alt="YouTube" /></a>&nbsp;&nbsp;
-<a href="https://bsky.app/profile/flickbox.lk"><img src="./assets/footer/icons/bluesky.svg" width="48" height="48" alt="Bluesky" /></a>&nbsp;&nbsp;
-<a href="https://x.com/flickboxhq"><img src="./assets/footer/icons/x.svg" width="48" height="48" alt="X" /></a>
+<a href="https://www.facebook.com/flickboxhq"><img src="./assets/footer/icons/facebook.svg" width="44" height="44" alt="Facebook" /></a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/company/flickboxhq"><img src="./assets/footer/icons/linkedin.svg" width="44" height="44" alt="LinkedIn" /></a>&nbsp;&nbsp;
+<a href="https://www.instagram.com/flickboxhq"><img src="./assets/footer/icons/instagram.svg" width="44" height="44" alt="Instagram" /></a>&nbsp;&nbsp;
+<a href="https://www.threads.com/@flickboxhq"><img src="./assets/footer/icons/threads.svg" width="44" height="44" alt="Threads" /></a>&nbsp;&nbsp;
+<a href="https://www.youtube.com/@flickboxlk"><img src="./assets/footer/icons/youtube.svg" width="44" height="44" alt="YouTube" /></a>&nbsp;&nbsp;
+<a href="https://bsky.app/profile/flickbox.lk"><img src="./assets/footer/icons/bluesky.svg" width="44" height="44" alt="Bluesky" /></a>&nbsp;&nbsp;
+<a href="https://x.com/flickboxhq"><img src="./assets/footer/icons/x.svg" width="44" height="44" alt="X" /></a>
 
 <img src="./assets/footer/rail.svg" width="100%" alt="" />
 
@@ -84,6 +82,6 @@
 <a href="https://www.flickbox.lk/terms"><img src="./assets/footer/links/terms.svg" height="30" alt="Terms of Service" /></a>&nbsp;
 <a href="https://www.flickbox.lk/privacy"><img src="./assets/footer/links/privacy.svg" height="30" alt="Privacy Policy" /></a>
 <br/>
-<img src="./assets/footer/copyright.svg" width="100%" alt="© 2026 FlickBox Technologies · Driven by Innovation. Built for Growth. All rights reserved." />
+<img src="./assets/footer/copyright.svg" width="100%" alt="© 2026 FlickBox Technologies · Driven by Innovation. Built for Growth. · All rights reserved." />
 
 </div>

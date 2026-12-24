@@ -1,39 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 326 184" width="326" height="184" role="img" aria-label="FlickBox Labs — Coming Soon: Experimental playground for research, open-source tools, and bold new ideas.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 326 192" width="326" height="192" role="img" aria-label="Labs — Coming Soon: Experimental playground for research, open-source tools, and bold new ideas.">
   <defs>
-    <linearGradient id="dp3-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#060A13"/>
-      <stop offset="100%" stop-color="#0B1222"/>
+    <linearGradient id="ec3-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D1424"/>
+      <stop offset="100%" stop-color="#090F1C"/>
     </linearGradient>
-    <linearGradient id="dp3-top" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#C084FC" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#C084FC" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    <linearGradient id="ec3-top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
     </linearGradient>
   </defs>
   <style>
-    .display { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', Helvetica, Arial, sans-serif; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif; }
     .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, Menlo, monospace; }
     .pulse { animation: dPulse 2.2s ease-in-out infinite; }
     @keyframes dPulse { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
     @media (prefers-reduced-motion: reduce) { .pulse { animation: none !important; } }
   </style>
-  <rect x="1.5" y="1.5" width="323" height="181" rx="16" fill="url(#dp3-bg)" stroke="#3B2464" stroke-width="1.25"/>
-  <rect x="52" y="1" width="222" height="2" rx="1" fill="url(#dp3-top)"/>
+  <rect x="0.8" y="0.8" width="324.4" height="190.4" rx="20" fill="url(#ec3-bg)" stroke="#1E293B" stroke-width="1.1"/>
+  <rect x="53" y="0.5" width="220" height="1.5" fill="url(#ec3-top)"/>
 
-  <rect x="18" y="18" width="26" height="26" rx="8" fill="#1A1034" stroke="#C084FC" stroke-opacity="0.45"/>
-  <path d="M 29 24.5 H 33 M 29.5 24.5 V 29 L 25.5 36.2 C 25.2 36.8 25.6 37.5 26.3 37.5 H 35.7 C 36.4 37.5 36.8 36.8 36.5 36.2 L 32.5 29 V 24.5" fill="none" stroke="#C084FC" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="30.5" cy="34" r="1.2" fill="#E9D5FF"/>
+  <rect x="20" y="20" width="38" height="38" rx="12" fill="#171436" stroke="#818CF8" stroke-opacity="0.4"/>
+  <path d="M 36.5 31 H 41.5 M 37 31 V 36.5 L 32.2 44.8 C 31.8 45.5 32.3 46.5 33.2 46.5 H 44.8 C 45.7 46.5 46.2 45.5 45.8 44.8 L 41 36.5 V 31" fill="none" stroke="#A78BFA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="38.5" cy="42.5" r="1.3" fill="#C4B5FD"/>
 
-  <rect x="206" y="20" width="102" height="22" rx="11" fill="#21190B" stroke="#F59E0B" stroke-opacity="0.45"/>
-  <circle class="pulse" cx="220" cy="31" r="3" fill="#F59E0B"/>
-  <text x="230" y="34.5" class="mono" font-size="9" font-weight="700" fill="#FCD34D">COMING SOON</text>
+  <rect x="206" y="28" width="100" height="22" rx="11" fill="#23190B" stroke="#F59E0B" stroke-opacity="0.4"/>
+  <circle class="pulse" cx="219" cy="39" r="2.8" fill="#F59E0B"/>
+  <text x="228" y="42.5" class="mono" font-size="9" font-weight="700" fill="#FBBF24">Coming Soon</text>
 
-  <text x="18" y="72" class="display" font-size="18" font-weight="800" fill="#F8FAFC">Labs</text>
-  <text x="18" y="96" class="display" font-size="12" fill="#94A3B8">Our experimental playground for</text>
-  <text x="18" y="113" class="display" font-size="12" fill="#94A3B8">research, open-source tools, and</text>
-  <text x="18" y="130" class="display" font-size="12" fill="#94A3B8">bold new ideas in technology.</text>
+  <text x="20" y="86" class="sans" font-size="18.5" font-weight="800" fill="#FFFFFF">Labs</text>
+  <text x="20" y="109" class="sans" font-size="12" fill="#94A3B8">Our experimental playground for</text>
+  <text x="20" y="126" class="sans" font-size="12" fill="#94A3B8">research, open-source tools, and</text>
+  <text x="20" y="143" class="sans" font-size="12" fill="#94A3B8">bold new ideas in technology.</text>
 
-  <line x1="18" y1="144" x2="308" y2="144" stroke="#162136" stroke-width="1"/>
-  <text x="18" y="166" class="mono" font-size="9.5" font-weight="700" fill="#C084FC">VISIT LABS ↗</text>
-  <text x="308" y="166" text-anchor="end" class="mono" font-size="9" fill="#475569">/LABS</text>
+  <line x1="20" y1="156" x2="306" y2="156" stroke="#182235" stroke-width="1"/>
+  <text x="20" y="177" class="sans" font-size="12" font-weight="700" fill="#A78BFA">Visit Labs  →</text>
 </svg>
