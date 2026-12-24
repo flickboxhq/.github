@@ -4,7 +4,10 @@ import path from "node:path";
 const ORG = process.env.GITHUB_REPOSITORY_OWNER || "flickboxhq";
 const REPO_LIMIT = Number(process.env.REPO_LIMIT || 6);
 const TOKEN = process.env.GITHUB_TOKEN;
-const README = path.join("profile", "README.md");
+const README_TARGETS = [
+  { file: path.join("profile", "README.md"), assetPrefix: "./assets" },
+  { file: "README.md", assetPrefix: "./profile/assets" },
+];
 const GENERATED_DIR = path.join("profile", "assets", "generated");
 const REPOS_DIR = path.join(GENERATED_DIR, "repos");
 
@@ -71,14 +74,14 @@ function wrapText(text, maxChars = 66, maxLines = 2) {
   return lines.slice(0, maxLines);
 }
 
-function replaceSection(readme, name, content, { required = false } = {}) {
+function replaceSection(readme, name, content, { required = false, file = "README.md" } = {}) {
   const start = `<!--${name}:START-->`;
   const end = `<!--${name}:END-->`;
   const startIdx = readme.indexOf(start);
   const endIdx = readme.indexOf(end);
 
   if (startIdx === -1 || endIdx === -1 || endIdx < startIdx) {
-    if (required) throw new Error(`Markers for ${name} not found in ${README}`);
+    if (required) throw new Error(`Markers for ${name} not found in ${file}`);
     return readme;
   }
 
@@ -236,9 +239,9 @@ async function generateRepoCards(repos) {
   return cards;
 }
 
-function buildRepoCardGrid(cards) {
+function buildRepoCardGrid(cards, assetPrefix = "./assets") {
   if (cards.length === 0) {
-    return `<div align="center">\n  <a href="https://github.com/orgs/${ORG}/repositories"><img src="./assets/generated/labs-status.svg" width="100%" alt="FlickBox Labs Open Source — View github.com/${ORG}" /></a>\n</div>`;
+    return `<div align="center">\n  <a href="https://github.com/orgs/${ORG}/repositories"><img src="${assetPrefix}/generated/labs-status.svg" width="100%" alt="FlickBox Labs Open Source — View github.com/${ORG}" /></a>\n</div>`;
   }
 
   const rows = [];
@@ -247,7 +250,7 @@ function buildRepoCardGrid(cards) {
     const line = pair
       .map(
         ({ repo, fileName }) =>
-          `<a href="${repo.html_url}"><img src="./assets/generated/repos/${fileName}" width="49%" alt="${escapeXml(repo.name)}" /></a>`
+          `<a href="${repo.html_url}"><img src="${assetPrefix}/generated/repos/${fileName}" width="49%" alt="${escapeXml(repo.name)}" /></a>`
       )
       .join("\n  ");
     rows.push(`  ${line}`);
@@ -258,7 +261,6 @@ function buildRepoCardGrid(cards) {
 
 async function main() {
   await mkdir(GENERATED_DIR, { recursive: true });
-  const original = await readFile(README, "utf8");
 
   const allRepos = await fetchOrgRepos();
   const recentRepos = allRepos
@@ -273,15 +275,26 @@ async function main() {
 
   await writeFile(path.join(GENERATED_DIR, "labs-status.svg"), buildLabsStatusSvg(), "utf8");
   const repoCards = await generateRepoCards(recentRepos);
-  const next = replaceSection(original, "ORG_REPOS", buildRepoCardGrid(repoCards), {
-    required: true,
-  });
 
-  if (next !== original) {
-    await writeFile(README, next, "utf8");
+  for (const target of README_TARGETS) {
+    let original;
+    try {
+      original = await readFile(target.file, "utf8");
+    } catch {
+      continue;
+    }
+    const next = replaceSection(
+      original,
+      "ORG_REPOS",
+      buildRepoCardGrid(repoCards, target.assetPrefix),
+      { required: target.file.includes("profile"), file: target.file }
+    );
+    if (next !== original) {
+      await writeFile(target.file, next, "utf8");
+    }
   }
 
-  console.log(`Synced ${ORG} organization README (${repoCards.length} public code repos).`);
+  console.log(`Synced ${ORG} organization READMEs (${repoCards.length} public code repos).`);
 }
 
 main().catch((err) => {
