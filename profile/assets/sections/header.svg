@@ -1,0 +1,326 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" role="img" aria-label="FLICKBOX.OS — FlickBox Technologies: Building Digital Excellence. Driven by Innovation. Built for Growth.">
+  <defs>
+    <linearGradient id="void-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#04060C"/>
+      <stop offset="50%" stop-color="#080C17"/>
+      <stop offset="100%" stop-color="#05070E"/>
+    </linearGradient>
+
+    <linearGradient id="outer-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.55"/>
+      <stop offset="35%" stop-color="#222B42" stop-opacity="0.8"/>
+      <stop offset="70%" stop-color="#A855F7" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#00FFA3" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <linearGradient id="specular-top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#00F0FF" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#A855F7" stop-opacity="0.95"/>
+      <stop offset="82%" stop-color="#00FFA3" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#00FFA3" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="hero-cyan-violet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="55%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+
+    <linearGradient id="cube-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="cube-left" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#3B0764" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="cube-right" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00FFA3" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#064E3B" stop-opacity="0.5"/>
+    </linearGradient>
+
+    <radialGradient id="mesh-cyan" cx="18%" cy="34%" r="42%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="mesh-violet" cx="76%" cy="46%" r="40%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.17"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="mesh-mint" cx="84%" cy="80%" r="34%">
+      <stop offset="0%" stop-color="#00FFA3" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#00FFA3" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00F0FF" stop-opacity="0.065"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="spatial-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.85" fill="#64748B" fill-opacity="0.28"/>
+    </pattern>
+
+    <filter id="glow-cyan" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <clipPath id="os-clip">
+      <rect x="1.5" y="1.5" width="997" height="517" rx="22"/>
+    </clipPath>
+
+    <filter id="brand-shadow" x="0%" y="0%" width="100%" height="100%">
+      <feColorMatrix type="matrix" values="
+        0.16 0.28 0.20 0 0
+        0.26 0.54 0.42 0 0
+        0.30 0.50 0.48 0 0
+        0    0    0    1 0"/>
+    </filter>
+    <radialGradient id="wm-fade-grad" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="54%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="84%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="wm-soft-mask">
+      <rect x="480" y="64" width="380" height="380" fill="url(#wm-fade-grad)"/>
+    </mask>
+
+    <path id="orbit-path-1" d="M -126,0 A 126,42 0 1,0 126,0 A 126,42 0 1,0 -126,0"/>
+    <path id="orbit-path-2" d="M 118,0 A 118,40 0 1,1 -118,0 A 118,40 0 1,1 118,0"/>
+    <path id="orbit-path-3" d="M -104,0 A 104,36 0 1,0 104,0 A 104,36 0 1,0 -104,0"/>
+  </defs>
+
+  <style>
+    .display { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, Menlo, monospace; }
+
+    .float-cube { animation: levitate 4.4s ease-in-out infinite; }
+    .ring-slow { animation: spinCW 28s linear infinite; }
+    .ring-rev { animation: spinCCW 22s linear infinite; }
+    .beam-sweep { animation: sweepBar 8.5s linear infinite; }
+    .cursor-blink { animation: curBlink 1.05s steps(1, end) infinite; }
+    .led-ping { animation: pingRad 2.4s cubic-bezier(0, 0, 0.2, 1) infinite; }
+    .wave-b1 { transform-box: fill-box; transform-origin: center; animation: wPulse 1.1s ease-in-out 0.0s infinite; }
+    .wave-b2 { transform-box: fill-box; transform-origin: center; animation: wPulse 1.1s ease-in-out 0.15s infinite; }
+    .wave-b3 { transform-box: fill-box; transform-origin: center; animation: wPulse 1.1s ease-in-out 0.30s infinite; }
+    .wave-b4 { transform-box: fill-box; transform-origin: center; animation: wPulse 1.1s ease-in-out 0.45s infinite; }
+    .wave-b5 { transform-box: fill-box; transform-origin: center; animation: wPulse 1.1s ease-in-out 0.60s infinite; }
+    .dock-glow { animation: softGlow 3.2s ease-in-out infinite; }
+    .horizon-flow { stroke-dasharray: 120 260; animation: hFlow 4.2s linear infinite; }
+
+    @keyframes levitate {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+    @keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes sweepBar {
+      0% { transform: translateX(-220px); }
+      100% { transform: translateX(1220px); }
+    }
+    @keyframes curBlink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes pingRad {
+      0% { r: 3.5; opacity: 0.9; }
+      80%, 100% { r: 10; opacity: 0; }
+    }
+    @keyframes wPulse {
+      0%, 100% { transform: scaleY(0.35); }
+      50% { transform: scaleY(1); }
+    }
+    @keyframes softGlow { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+    @keyframes hFlow { from { stroke-dashoffset: 380; } to { stroke-dashoffset: 0; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .float-cube, .ring-slow, .ring-rev, .beam-sweep, .cursor-blink, .led-ping, .wave-b1, .wave-b2, .wave-b3, .wave-b4, .wave-b5, .dock-glow, .horizon-flow {
+        animation: none !important;
+      }
+    }
+  </style>
+
+  <!-- ================= SPATIAL CANVAS & AMBIENT MESHES ================= -->
+  <g clip-path="url(#os-clip)">
+    <rect x="0" y="0" width="1000" height="520" fill="url(#void-bg)"/>
+    <rect x="0" y="54" width="1000" height="466" fill="url(#spatial-dots)"/>
+    <rect x="0" y="0" width="1000" height="520" fill="url(#mesh-cyan)"/>
+    <rect x="0" y="0" width="1000" height="520" fill="url(#mesh-violet)"/>
+    <rect x="0" y="0" width="1000" height="520" fill="url(#mesh-mint)"/>
+
+    <g mask="url(#wm-soft-mask)" opacity="0.16">
+      <image style="mix-blend-mode:screen" href="data:image/jpeg;base64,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" x="490" y="72" width="360" height="360" preserveAspectRatio="xMidYMid meet" filter="url(#brand-shadow)"/>
+    </g>
+
+    <path d="M 0 436 L 1000 436" stroke="#1E293B" stroke-width="0.8" stroke-opacity="0.6"/>
+    <path d="M 100 436 L 20 520 M 240 436 L 185 520 M 380 436 L 350 520 M 500 436 L 500 520 M 620 436 L 650 520 M 760 436 L 815 520 M 900 436 L 980 520"
+          stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.45"/>
+
+    <rect class="beam-sweep" x="0" y="54" width="180" height="466" fill="url(#sheen)"/>
+  </g>
+
+  <rect x="1.5" y="1.5" width="997" height="517" rx="22" fill="none" stroke="url(#outer-rim)" stroke-width="1.4"/>
+  <rect x="140" y="1" width="720" height="2.2" rx="1.1" fill="url(#specular-top)"/>
+
+  <!-- ================= TOP SPATIAL OS MENU BAR + DYNAMIC ISLAND ================= -->
+  <path d="M 2 54 L 998 54" stroke="#182236" stroke-width="1"/>
+
+  <g transform="translate(26, 15)">
+    <rect x="0" y="0" width="24" height="24" rx="7" fill="#0B1628" stroke="#00F0FF" stroke-opacity="0.6"/>
+    <image href="data:image/png;base64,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" x="3" y="3" width="18" height="18" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+  <text x="60" y="31.5" class="mono" font-size="12" font-weight="700" fill="#F8FAFC" letter-spacing="1.4">FLICKBOX<tspan fill="#00F0FF">.OS</tspan></text>
+
+  <!-- Dynamic Island Center Pill -->
+  <rect x="334" y="11" width="332" height="32" rx="16" fill="#030509" stroke="#22304C" stroke-width="1.1"/>
+  <circle class="led-ping" cx="354" cy="27" r="3.5" fill="#00FFA3"/>
+  <circle cx="354" cy="27" r="3.5" fill="#00FFA3" filter="url(#glow-cyan)"/>
+  <text x="368" y="31" class="mono" font-size="10.2" font-weight="600" fill="#E2E8F0" letter-spacing="0.6">LIVE · BUILDING DIGITAL EXCELLENCE</text>
+  <g transform="translate(626, 20)">
+    <rect class="wave-b1" x="0"  y="2" width="2.8" height="10" rx="1.4" fill="#00F0FF"/>
+    <rect class="wave-b2" x="5"  y="0" width="2.8" height="14" rx="1.4" fill="#60A5FA"/>
+    <rect class="wave-b3" x="10" y="1" width="2.8" height="12" rx="1.4" fill="#A855F7"/>
+    <rect class="wave-b4" x="15" y="0" width="2.8" height="14" rx="1.4" fill="#00FFA3"/>
+    <rect class="wave-b5" x="20" y="3" width="2.8" height="8"  rx="1.4" fill="#00F0FF"/>
+  </g>
+
+  <text x="974" y="31" text-anchor="end" class="mono" font-size="10.5" fill="#64748B" letter-spacing="0.6">SOUTHERN, LK <tspan fill="#334155">|</tspan> <tspan fill="#00F0FF">FLICKBOX.LK</tspan></text>
+
+  <!-- ================= LEFT HERO IDENTITY MONOLITH ================= -->
+  <rect x="40" y="92" width="8" height="8" rx="2" fill="#00F0FF" filter="url(#glow-cyan)"/>
+  <text x="58" y="100" class="mono" font-size="11" font-weight="600" fill="#7DD3FC" letter-spacing="2.2">SOFTWARE DEVELOPMENT STUDIO // LK</text>
+
+  <text x="38" y="168" class="display" font-size="62" font-weight="800" fill="#F8FAFC" letter-spacing="-2">FLICK<tspan fill="url(#hero-cyan-violet)">BOX</tspan></text>
+  <text x="41" y="200" class="mono" font-size="12.5" font-weight="500" fill="#94A3B8" letter-spacing="3.2">TECHNOLOGIES · DRIVEN BY INNOVATION</text>
+
+  <!-- 4 Glass Pillar & Guarantee Chips from About.jsx & ContactUs.jsx -->
+  <g transform="translate(40, 228)">
+    <rect x="0" y="0" width="238" height="32" rx="16" fill="#0B1325" fill-opacity="0.9" stroke="#1E3A5F" stroke-width="1"/>
+    <circle cx="16" cy="16" r="3.5" fill="#00F0FF"/>
+    <text x="28" y="20" class="display" font-size="12" font-weight="600" fill="#E2E8F0">Engineering-First Culture</text>
+
+    <rect x="250" y="0" width="244" height="32" rx="16" fill="#0A1B1E" fill-opacity="0.9" stroke="#11483E" stroke-width="1"/>
+    <circle cx="266" cy="16" r="3.5" fill="#00FFA3"/>
+    <text x="278" y="20" class="display" font-size="12" font-weight="600" fill="#6EE7B7">Strategic Product Thinking</text>
+
+    <rect x="0" y="42" width="238" height="32" rx="16" fill="#131026" fill-opacity="0.9" stroke="#3B2362" stroke-width="1"/>
+    <circle cx="16" cy="58" r="3.5" fill="#C084FC"/>
+    <text x="28" y="62" class="display" font-size="12" font-weight="600" fill="#E9D5FF">Built for Long-Term Scale</text>
+
+    <rect x="250" y="42" width="244" height="32" rx="16" fill="#14131E" fill-opacity="0.9" stroke="#334155" stroke-width="1"/>
+    <circle cx="266" cy="58" r="3.5" fill="#F59E0B"/>
+    <text x="278" y="62" class="display" font-size="12" font-weight="500" fill="#FDE68A">24h Reply · 100% Ownership</text>
+  </g>
+
+  <!-- Neural Command Launcher -->
+  <g transform="translate(40, 330)">
+    <rect x="0" y="0" width="494" height="58" rx="14" fill="#060A13" fill-opacity="0.95" stroke="#223252" stroke-width="1.2"/>
+    <rect x="1" y="1" width="492" height="1.2" rx="1" fill="url(#specular-top)" fill-opacity="0.5"/>
+    <rect x="14" y="14" width="38" height="30" rx="8" fill="#0E182B" stroke="#00F0FF" stroke-opacity="0.45"/>
+    <text x="33" y="33.5" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#00F0FF">⌘K</text>
+
+    <text x="68" y="27" class="mono" font-size="12.5" font-weight="600" fill="#F8FAFC">build <tspan fill="#00F0FF">--web</tspan> <tspan fill="#C084FC">--mobile</tspan> <tspan fill="#00FFA3">--systems</tspan> <tspan fill="#60A5FA">--cloud</tspan></text>
+    <rect class="cursor-blink" x="418" y="14" width="2.5" height="16" rx="1" fill="#00F0FF" filter="url(#glow-cyan)"/>
+    <text x="68" y="45" class="mono" font-size="10.2" fill="#64748B">Digital foundations for future success · Global businesses</text>
+  </g>
+
+  <!-- ================= RIGHT 3D SPATIAL HOLOGRAPHIC CORE ================= -->
+  <g transform="translate(762, 238)">
+    <circle cx="0" cy="0" r="118" fill="url(#mesh-violet)" opacity="0.9"/>
+
+    <g class="ring-slow">
+      <circle cx="0" cy="0" r="144" fill="none" stroke="#1E2D4A" stroke-width="1" stroke-dasharray="2 8"/>
+      <circle cx="0" cy="0" r="136" fill="none" stroke="#00F0FF" stroke-width="1.2" stroke-opacity="0.35" stroke-dasharray="30 55 12 55"/>
+    </g>
+
+    <g class="ring-rev">
+      <circle cx="0" cy="0" r="92" fill="none" stroke="#A855F7" stroke-width="1.1" stroke-opacity="0.45" stroke-dasharray="18 22"/>
+    </g>
+
+    <g transform="rotate(-24)">
+      <ellipse cx="0" cy="0" rx="126" ry="42" fill="none" stroke="#00F0FF" stroke-width="1.4" stroke-opacity="0.5"/>
+      <circle r="4.5" fill="#00F0FF" filter="url(#glow-cyan)">
+        <animateMotion dur="6.5s" repeatCount="indefinite"><mpath href="#orbit-path-1"/></animateMotion>
+      </circle>
+    </g>
+
+    <g transform="rotate(28)">
+      <ellipse cx="0" cy="0" rx="118" ry="40" fill="none" stroke="#C084FC" stroke-width="1.4" stroke-opacity="0.5"/>
+      <circle r="4.2" fill="#C084FC" filter="url(#glow-cyan)">
+        <animateMotion dur="8.2s" repeatCount="indefinite"><mpath href="#orbit-path-2"/></animateMotion>
+      </circle>
+    </g>
+
+    <g transform="rotate(82)">
+      <ellipse cx="0" cy="0" rx="104" ry="36" fill="none" stroke="#00FFA3" stroke-width="1.2" stroke-opacity="0.42"/>
+      <circle r="3.8" fill="#00FFA3" filter="url(#glow-cyan)">
+        <animateMotion dur="10s" repeatCount="indefinite"><mpath href="#orbit-path-3"/></animateMotion>
+      </circle>
+    </g>
+
+    <g class="float-cube">
+      <polygon points="0,-48 42,-24 0,0 -42,-24" fill="url(#cube-top)" stroke="#7DD3FC" stroke-width="1.2"/>
+      <polygon points="-42,-24 0,0 0,48 -42,24" fill="url(#cube-left)" stroke="#C084FC" stroke-width="1.1"/>
+      <polygon points="0,0 42,-24 42,24 0,48" fill="url(#cube-right)" stroke="#00FFA3" stroke-width="1.1"/>
+      <polygon points="0,-24 21,-12 0,0 -21,-12" fill="#00F0FF" fill-opacity="0.22" stroke="#FFFFFF" stroke-width="0.9" stroke-opacity="0.8"/>
+      <polygon points="-21,-12 0,0 0,24 -21,12" fill="#A855F7" fill-opacity="0.22" stroke="#E9D5FF" stroke-width="0.8" stroke-opacity="0.65"/>
+      <polygon points="0,0 21,-12 21,12 0,24" fill="#00FFA3" fill-opacity="0.22" stroke="#A7F3D0" stroke-width="0.8" stroke-opacity="0.65"/>
+      <circle cx="0" cy="0" r="4" fill="#FFFFFF" filter="url(#glow-cyan)"/>
+    </g>
+  </g>
+
+  <!-- Holographic Spatial Callouts matching Home.jsx Departments -->
+  <polyline points="670,136 648,108 576,108" fill="none" stroke="#00FFA3" stroke-width="1" stroke-opacity="0.6"/>
+  <circle cx="670" cy="136" r="2.5" fill="#00FFA3"/>
+  <rect x="550" y="88" width="132" height="22" rx="6" fill="#071C19" stroke="#00FFA3" stroke-opacity="0.5"/>
+  <text x="616" y="102.5" text-anchor="middle" class="mono" font-size="9.2" font-weight="700" fill="#6EE7B7">SERVICES · LIVE</text>
+
+  <polyline points="852,136 872,108 946,108" fill="none" stroke="#00F0FF" stroke-width="1" stroke-opacity="0.6"/>
+  <circle cx="852" cy="136" r="2.5" fill="#00F0FF"/>
+  <rect x="844" y="88" width="128" height="22" rx="6" fill="#071324" stroke="#00F0FF" stroke-opacity="0.5"/>
+  <text x="908" y="102.5" text-anchor="middle" class="mono" font-size="9.2" font-weight="700" fill="#7DD3FC">PRODUCTS · SOON</text>
+
+  <polyline points="852,342 872,368 946,368" fill="none" stroke="#C084FC" stroke-width="1" stroke-opacity="0.6"/>
+  <circle cx="852" cy="342" r="2.5" fill="#C084FC"/>
+  <rect x="844" y="366" width="128" height="22" rx="6" fill="#140D26" stroke="#C084FC" stroke-opacity="0.5"/>
+  <text x="908" y="380.5" text-anchor="middle" class="mono" font-size="9.2" font-weight="700" fill="#E9D5FF">LABS · R&amp;D &amp; OSS</text>
+
+  <!-- ================= BOTTOM FLOATING SPATIAL OS DOCK ================= -->
+  <path class="horizon-flow" d="M 30 436 L 970 436" fill="none" stroke="url(#specular-top)" stroke-width="1.6"/>
+
+  <rect x="190" y="448" width="620" height="54" rx="18" fill="#090F1E" fill-opacity="0.92" stroke="#233252" stroke-width="1.2"/>
+  <rect x="230" y="448" width="540" height="1.2" rx="1" fill="url(#specular-top)" fill-opacity="0.6"/>
+
+  <g transform="translate(214, 458)" class="mono" font-size="9" font-weight="700">
+    <rect x="0" y="0" width="84" height="32" rx="10" fill="#0D1F36" stroke="#00F0FF" stroke-opacity="0.55"/>
+    <circle cx="14" cy="16" r="3" fill="#00F0FF" filter="url(#glow-cyan)"/>
+    <text x="25" y="19.5" fill="#E0F2FE">01 STORY</text>
+    <circle class="dock-glow" cx="42" cy="39" r="2" fill="#00F0FF"/>
+
+    <rect x="96" y="0" width="90" height="32" rx="10" fill="#0B1528" stroke="#1E2D4A"/>
+    <circle cx="110" cy="16" r="3" fill="#00FFA3"/>
+    <text x="121" y="19.5" fill="#CBD5E1">02 BUILD</text>
+    <circle cx="141" cy="39" r="1.6" fill="#334155"/>
+
+    <rect x="198" y="0" width="88" height="32" rx="10" fill="#0B1528" stroke="#1E2D4A"/>
+    <circle cx="212" cy="16" r="3" fill="#C084FC"/>
+    <text x="223" y="19.5" fill="#CBD5E1">03 STACK</text>
+    <circle cx="242" cy="39" r="1.6" fill="#334155"/>
+
+    <rect x="298" y="0" width="90" height="32" rx="10" fill="#0B1528" stroke="#1E2D4A"/>
+    <circle cx="312" cy="16" r="3" fill="#60A5FA"/>
+    <text x="323" y="19.5" fill="#CBD5E1">04 FLOW</text>
+    <circle cx="343" cy="39" r="1.6" fill="#334155"/>
+
+    <rect x="400" y="0" width="88" height="32" rx="10" fill="#0B1528" stroke="#1E2D4A"/>
+    <circle cx="414" cy="16" r="3" fill="#00FFA3"/>
+    <text x="425" y="19.5" fill="#CBD5E1">05 LABS</text>
+    <circle cx="444" cy="39" r="1.6" fill="#334155"/>
+
+    <rect x="500" y="0" width="76" height="32" rx="10" fill="#12142B" stroke="#3B2362"/>
+    <circle cx="514" cy="16" r="3" fill="#F59E0B"/>
+    <text x="524" y="19.5" fill="#FDE68A">COMMS</text>
+    <circle cx="538" cy="39" r="1.6" fill="#334155"/>
+  </g>
+</svg>
